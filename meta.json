@@ -1,0 +1,80 @@
+{
+ "id": "w125",
+ "repo": "koshi-gire",
+ "repository": "https://github.com/boku-kai/koshi-gire",
+ "title": "香紙切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://www.metmuseum.org/art/collection/search/816188",
+   "original": "https://images.metmuseum.org/CRDImages/as/original/DP-19308-002.jpg",
+   "license": "CC0 (The Met Open Access)",
+   "artist": "Kodai no Kimi",
+   "credit": "The Metropolitan Museum of Art, Mary and Cheney Cowles Collection, Gift of Mary and Cheney Cowles, 2018",
+   "description": "Poem about Cherry Blossoms from Collection of Elegant Flowers (Reikashū), one of the Scented-Paper Fragments (Kōshi-gire) (Hanging scroll)",
+   "date": "late 11th century"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/039.jpg",
+     "thumb": "ndl/1179359/thumbs/039.jpg",
+     "frame": 39,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000039",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      1081,
+      1025,
+      1937,
+      3186
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/083.jpg",
+     "thumb": "ndl/1907743/thumbs/083.jpg",
+     "frame": 83,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000083",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      582,
+      636,
+      1540,
+      2372
+     ]
+    }
+   ]
+  }
+ ]
+}
